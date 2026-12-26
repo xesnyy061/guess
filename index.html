@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Guess the number</title>
+<style>body{font-family:system-ui;text-align:center;padding:40px}input{font-size:18px;padding:8px}</style>
+</head><body><h1>Guess the number</h1><p>1 - 100</p>
+<input id="i" type="number"><button onclick="g()">guess</button><p id="o"></p>
+<script>
+let n=Math.floor(Math.random()*100)+1,tries=0;
+function g(){tries++;const v=+document.getElementById('i').value;
+document.getElementById('o').textContent=v===n?`correct in ${tries} tries`:v<n?'higher':'lower'}
+</script></body></html>
